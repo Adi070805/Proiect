@@ -1,0 +1,3 @@
+C:/Users/troca/CLionProjects/Proiect_POO/cmake-build-debug/CMakeFiles/LibraryProject.dir
+C:/Users/troca/CLionProjects/Proiect_POO/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/troca/CLionProjects/Proiect_POO/cmake-build-debug/CMakeFiles/rebuild_cache.dir

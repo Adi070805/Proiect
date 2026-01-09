@@ -1,0 +1,14 @@
+# ninja log v6
+8	1191	7892728478709886	CMakeFiles/Proiect_POO.dir/main.cpp.obj	3db850a847997b27
+803	1054	7892689788274853	Proiect_POO.exe	aa814bd37a08f9b5
+3	690	7892735407568628	build.ninja	8160b13eafe074b6
+3	690	7892735407503798	C:/Users/troca/CLionProjects/Proiect_POO/cmake-build-debug/cmake_install.cmake	8160b13eafe074b6
+27	515	7892735858713133	CMakeFiles/LibraryProject.dir/src/Magazine.cpp.obj	9be34780927c812a
+12	528	7892735858557520	CMakeFiles/LibraryProject.dir/src/Publication.cpp.obj	477c53f0ba617c40
+19	530	7892735858624788	CMakeFiles/LibraryProject.dir/src/Book.cpp.obj	6d8f90c9ae70f1f6
+37	617	7892735858803333	CMakeFiles/LibraryProject.dir/src/Library.cpp.obj	4341e59da0484f55
+3	658	7892735858462193	CMakeFiles/LibraryProject.dir/src/main.cpp.obj	1157c809c33aed3e
+658	1048	7892735865012287	LibraryProject.exe	f9d3eef17bd16c47
+184	2894	7894293111876499	CMakeFiles/LibraryProject.dir/src/Book.cpp.obj	6d8f90c9ae70f1f6
+169	4358	7894293111730882	CMakeFiles/LibraryProject.dir/src/main.cpp.obj	1157c809c33aed3e
+4358	5303	7894293153625462	LibraryProject.exe	f9d3eef17bd16c47
